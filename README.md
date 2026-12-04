@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**itsbiotic/itsbiotic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm itsbiotic 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Aspiring Cybersecurity Professional | Engineering Student</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Interested in cybersecurity, software development and technology.
+</p>
+
+---
+
+### About Me
+
+- 🎓 Studying Level 3 Aeronautical Engineering
+- 💻 Learning Python and software development
+- 🔐 Interested in cybersecurity and networking
+- 🚀 Enjoy building projects and learning new technologies
+- 📚 Currently developing my programming and technical skills
+
+### Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux,arduino" />
+</p>
+
+### Current Focus
+
+- Improving my Python programming
+- Learning networking and cybersecurity fundamentals
+- Building practical projects
+- Developing my understanding of computer systems
+
+### Projects
+
+| Project | Description |
+|---|---|
+| [Webflyx](https://github.com/itsbiotic/webflyx) | Learning project from Boot.dev |
+
+---
+
+<p align="center">
+  <i>Always learning. Always building.</i>
+</p>

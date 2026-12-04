@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm itsbiotic 👋</h1>
+<h1 align="center">Hi, I'm Archie 👋</h1>
 
 <h3 align="center">Aspiring Cybersecurity Professional | Engineering Student</h3>
 

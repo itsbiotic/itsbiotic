@@ -38,6 +38,4 @@
 
 ---
 
-<p align="center">
-  <i>Always learning. Always building.</i>
-</p>
+
